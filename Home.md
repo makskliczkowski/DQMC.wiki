@@ -6,11 +6,11 @@ Here a C++ code is presented work on the Hubbard-like models with space time for
 
 [Introduction](https://github.com/makskliczkowski/DQMC/wiki/Introduction)
 
-> [List of general variable and methods](https://github.com/makskliczkowski/DQMC/wiki/Introduction/Main-elements-of-the-code)
+> [List of general variable and methods](https://github.com/makskliczkowski/DQMC/wiki/Main-elements-of-the-code)
 
-> [User interface](https://github.com/makskliczkowski/DQMC/wiki/Introduction/User-interface)
+> [User interface](https://github.com/makskliczkowski/DQMC/wiki/User-interface)
 
-> [Random number generator](https://github.com/makskliczkowski/DQMC/wiki/Introduction/Random-number-generator)
+> [Random number generator](https://github.com/makskliczkowski/DQMC/wiki/Random-number-generator)
 
 [General lattice model](https://github.com/makskliczkowski/DQMC/wiki/Lattice-model)
 
