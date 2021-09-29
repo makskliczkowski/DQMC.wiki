@@ -6,7 +6,7 @@ Here a C++ code is presented work on the Hubbard-like models with space time for
 
 [Introduction](https://github.com/makskliczkowski/DQMC/wiki/Introduction)
 
-> [List of general variable and methods](https://github.com/makskliczkowski/DQMC/wiki/Main-elements-of-the-code)
+> [Main elements of the code](https://github.com/makskliczkowski/DQMC/wiki/Main-elements-of-the-code)
 
 > [User interface](https://github.com/makskliczkowski/DQMC/wiki/User-interface)
 
