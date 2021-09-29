@@ -63,7 +63,8 @@ For i = x,y,z
 The parser will be later extended to choose the calculated quantities _ad hoc_, while now all of them are calculated due to their marginal abundance. See [![f105] User interface](https://github.com/makskliczkowski/DQMC/wiki/User-interface)
 
 
-### [HOME](https://github.com/makskliczkowski/DQMC/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] Main Code elements](https://github.com/makskliczkowski/DQMC/wiki/Main-elements-of-the-code)
+### [HOME](https://github.com/makskliczkowski/DQMC/wiki) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![f102] 
+### Main Code elements](https://github.com/makskliczkowski/DQMC/wiki/Main-elements-of-the-code)
 ### [![f103] User Interface](https://github.com/makskliczkowski/DQMC/wiki/User-interface)
 ### [![f103] Random Numbers](https://github.com/makskliczkowski/DQMC/wiki/Random-number-generator)
 
