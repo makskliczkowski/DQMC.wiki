@@ -1,6 +1,6 @@
 # General usage 
 
-The program is layed out as follows: a general pure virtual template class `Lattice` containing the most generic methods allows the derived classes for different lattices. Down below, the pure virtual $Lattice model$ class posseses all the general methods needed for Monte Carlo simulations for models on lattices. From that class, the $HubbardModel$ class derives its method, while keeping the pure virtual character for the next models - $HubbardQR$ and $HubbardST$ to be derived. In `main.cpp` tests are performed via inclusion of the general user_interface and you can simply use the already created functions for this task.
+The program is layed out as follows: a general pure virtual template class `Lattice` containing the most generic methods allows the derived classes for different lattices. Down below, the pure virtual $Lattice model$ class posseses all the general methods needed for Monte Carlo simulations for models on lattices. From that class, the `HubbardModel` class derives its method, while keeping the pure virtual character for the next models - `HubbardQR` and `HubbardST` to be derived. In `main.cpp` tests are performed via inclusion of the general user_interface and you can simply use the already created functions for this task.
 
 The usage of the interface for parameters set is made to be easily generalized to more complicated spin models. The Hubbard User Interface is described below:
 
