@@ -1,4 +1,4 @@
-## Welcome to the Transverse_Ising_ETH wiki!
+## Welcome to the Determinant Quantum Monte Carlo wiki!
 Here a C++ code is presented work on the Hubbard-like models with space time formulation or with the decomposition schemes. The idea is to investigate the possibility of creating a methodology that would allow a reasearch on various models using Monte Carlo simulations.
 
 
